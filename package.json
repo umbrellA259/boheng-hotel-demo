@@ -1,0 +1,27 @@
+{
+  "name": "boheng-hotel-workbench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "node build.mjs",
+    "build:pages": "node build.mjs --demo",
+    "dev": "node server.mjs --dev",
+    "verify": "node verify.mjs",
+    "backup": "node --disable-warning=ExperimentalWarning backup.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "lucide-react": "0.562.0",
+    "exceljs": "4.4.0",
+    "playwright-core": "1.56.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.2"
+  }
+}

@@ -1,0 +1,14 @@
+node_modules/
+data/
+*.log
+.env*
+*.sqlite*
+*.db*
+*.pem
+*.key
+*.xlsx
+*.pdf
+src/index.json
+public/main.js
+public/main.css
+pages-preview/
